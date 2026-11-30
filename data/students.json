@@ -1,0 +1,18 @@
+[
+  {
+    "id": "101",
+    "name": "jasmine",
+    "age": 20,
+    "department": "aiml",
+    "email": "jas@gmail.com",
+    "phone": "98765432193"
+  },
+  {
+    "id": "102",
+    "name": "shafiya",
+    "age": 20,
+    "department": "aids",
+    "email": "shaf@gmail.com",
+    "phone": "090876454321"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "student-record-app",
+  "version": "1.0.0",
+  "description": "File based student record management application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
